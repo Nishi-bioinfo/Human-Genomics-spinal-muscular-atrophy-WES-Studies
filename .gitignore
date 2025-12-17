@@ -1,0 +1,65 @@
+# Raw & processed data
+Raw_Data/
+Outputs/
+
+# Bioinformatics files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sam
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+*.tbi
+*.csi
+*.avinput
+
+# Reference & indexes
+*.fa
+*.fai
+*.dict
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+
+# ANNOVAR
+humandb/
+
+# Logs
+*.log
+# Raw & processed data
+Raw_Data/
+Outputs/
+
+# Bioinformatics files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sam
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+*.tbi
+*.csi
+
+# Reference & indexes
+*.fa
+*.fai
+*.dict
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+
+# ANNOVAR
+humandb/
+
+# Logs
+*.log
